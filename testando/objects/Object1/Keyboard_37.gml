@@ -1,0 +1,5 @@
+if andar
+{
+	x -= vel
+}
+
