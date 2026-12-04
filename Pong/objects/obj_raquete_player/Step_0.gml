@@ -1,0 +1,3 @@
+qual_player()
+
+

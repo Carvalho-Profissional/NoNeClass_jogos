@@ -8,12 +8,16 @@
   "instanceCreationOrder":[
     {"name":"inst_7C371A54","path":"rooms/rm_menu/rm_menu.yy",},
     {"name":"inst_1D4B112A","path":"rooms/rm_menu/rm_menu.yy",},
+    {"name":"inst_5A15C57C","path":"rooms/rm_menu/rm_menu.yy",},
+    {"name":"inst_3D526351","path":"rooms/rm_menu/rm_menu.yy",},
   ],
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"raquetes","depth":0,"effectEnabled":true,"effectType":null,"gridX":16,"gridY":16,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_7C371A54","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7C371A54","objectId":{"name":"obj_raquete_player","path":"objects/obj_raquete_player/obj_raquete_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":64.0,"y":96.0,},
         {"$GMRInstance":"v4","%Name":"inst_1D4B112A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1D4B112A","objectId":{"name":"Obj_raquete_bot","path":"objects/Obj_raquete_bot/Obj_raquete_bot.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":528.0,"y":98.0,},
+        {"$GMRInstance":"v4","%Name":"inst_5A15C57C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5A15C57C","objectId":{"name":"Obj_botao_play","path":"objects/Obj_botao_play/Obj_botao_play.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":240.0,"y":176.0,},
+        {"$GMRInstance":"v4","%Name":"inst_3D526351","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3D526351","objectId":{"name":"Obj_botao_tipo_partida","path":"objects/Obj_botao_tipo_partida/Obj_botao_tipo_partida.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":240.0,"y":240.0,},
       ],"layers":[],"name":"raquetes","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"olhos","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_636F15E0","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_636F15E0","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"bolinha_olho","path":"sprites/bolinha_olho/bolinha_olho.yy",},"x":0.0,"y":-64.0,},
