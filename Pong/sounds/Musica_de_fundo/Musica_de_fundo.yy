@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"Musica_de_fundo.ogg",
-  "volume":1.0,
+  "volume":0.51,
 }

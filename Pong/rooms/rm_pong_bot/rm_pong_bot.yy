@@ -1,7 +1,7 @@
 {
   "$GMRoom":"v1",
   "%Name":"rm_pong_bot",
-  "creationCodeFile":"",
+  "creationCodeFile":"rooms/rm_pong_bot/RoomCreationCode.gml",
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,
@@ -12,6 +12,8 @@
     {"name":"inst_5A0B727","path":"rooms/rm_pong_bot/rm_pong_bot.yy",},
     {"name":"inst_D836C6D","path":"rooms/rm_pong_bot/rm_pong_bot.yy",},
     {"name":"inst_6C5BBE88","path":"rooms/rm_pong_bot/rm_pong_bot.yy",},
+    {"name":"inst_177374BC","path":"rooms/rm_pong_bot/rm_pong_bot.yy",},
+    {"name":"inst_53B4A374","path":"rooms/rm_pong_bot/rm_pong_bot.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -20,8 +22,12 @@
         {"$GMRInstance":"v4","%Name":"inst_336DB1B2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_336DB1B2","objectId":{"name":"Obj_raquete_bot","path":"objects/Obj_raquete_bot/Obj_raquete_bot.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":528.0,"y":112.0,},
         {"$GMRInstance":"v4","%Name":"inst_2BE5A3C4","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2BE5A3C4","objectId":{"name":"Obj_colisor","path":"objects/Obj_colisor/Obj_colisor.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":20.0,"scaleY":1.0,"x":0.0,"y":-32.0,},
         {"$GMRInstance":"v4","%Name":"inst_5A0B727","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5A0B727","objectId":{"name":"Obj_colisor","path":"objects/Obj_colisor/Obj_colisor.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":20.125,"scaleY":1.0,"x":-3.0,"y":361.0,},
-        {"$GMRInstance":"v4","%Name":"inst_D836C6D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_D836C6D","objectId":{"name":"obj_col_marcacao","path":"objects/obj_col_marcacao/obj_col_marcacao.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":11.5,"x":640.0,"y":0.0,},
+        {"$GMRInstance":"v4","%Name":"inst_D836C6D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_D836C6D","objectId":{"name":"obj_col_marcacao","path":"objects/obj_col_marcacao/obj_col_marcacao.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_col_marcacao","path":"objects/obj_col_marcacao/obj_col_marcacao.yy",},"propertyId":{"name":"time","path":"objects/obj_col_marcacao/obj_col_marcacao.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"2",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":11.5,"x":640.0,"y":0.0,},
         {"$GMRInstance":"v4","%Name":"inst_6C5BBE88","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6C5BBE88","objectId":{"name":"obj_col_marcacao","path":"objects/obj_col_marcacao/obj_col_marcacao.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":11.5,"x":-32.0,"y":0.0,},
+        {"$GMRInstance":"v4","%Name":"inst_177374BC","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_177374BC","objectId":{"name":"obj_pontuacao","path":"objects/obj_pontuacao/obj_pontuacao.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
+        {"$GMRInstance":"v4","%Name":"inst_53B4A374","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_53B4A374","objectId":{"name":"Obj_bola","path":"objects/Obj_bola/Obj_bola.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":297.0,"y":162.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"olhos","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_351BE7E4","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_351BE7E4","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"bolinha_olho","path":"sprites/bolinha_olho/bolinha_olho.yy",},"x":0.0,"y":-64.0,},
@@ -54,7 +60,7 @@
   },
   "sequenceId":null,
   "views":[
-    {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
+    {"hborder":32,"hport":720,"hspeed":-1,"hview":360,"inherit":false,"objectId":null,"vborder":32,"visible":true,"vspeed":-1,"wport":1280,"wview":640,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
@@ -65,8 +71,8 @@
   ],
   "viewSettings":{
     "clearDisplayBuffer":true,
-    "clearViewBackground":false,
-    "enableViews":false,
+    "clearViewBackground":true,
+    "enableViews":true,
     "inheritViewSettings":false,
   },
   "volume":1.0,

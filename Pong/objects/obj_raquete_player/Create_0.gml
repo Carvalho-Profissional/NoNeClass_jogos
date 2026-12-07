@@ -6,6 +6,14 @@ pra_baixo = 0
 
 qual_player = function()
 {
+	if global.restart
+	{
+		x = 64
+		y = 128
+		global.restart = false
+	}
+
+	
 	if player == 1
 	{
 		pra_cima = keyboard_check(ord("W"))

@@ -18,7 +18,10 @@ muda_destino = function()
 	{
 		texto = "2 Jogadores"
 	}
-	
+	else if texto == "2 Jogadores"
+	{
+		texto = "1 Jogador"
+	}
 
 }
 
