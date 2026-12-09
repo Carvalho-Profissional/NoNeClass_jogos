@@ -1,5 +1,14 @@
+restart_player = false
 direita = 0
 esquerda = 0
+pontos= 0
+pontos_pegos =0
+pontos_totais=0
+time = 0
+time_pontos = 0
+x_pos_normal = 0
+x_pos_invertido = 0
+
 
 movimentacao = function()
 {

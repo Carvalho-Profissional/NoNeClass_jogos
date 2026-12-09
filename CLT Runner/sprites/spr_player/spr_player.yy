@@ -1,8 +1,8 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_player",
-  "bboxMode":0,
-  "bbox_bottom":26,
+  "bboxMode":2,
+  "bbox_bottom":16,
   "bbox_left":0,
   "bbox_right":21,
   "bbox_top":0,

@@ -1,15 +1,20 @@
 {
   "$GMObject":"",
-  "%Name":"Object8",
-  "eventList":[],
+  "%Name":"obj_carteira",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"Object8",
+  "name":"obj_carteira",
   "overriddenProperties":[],
   "parent":{
     "name":"invocacaos",
     "path":"folders/objetos/invocacaos.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_batata",
+    "path":"objects/obj_batata/obj_batata.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

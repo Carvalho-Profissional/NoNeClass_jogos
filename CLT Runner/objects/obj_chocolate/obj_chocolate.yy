@@ -9,7 +9,10 @@
     "name":"invocacaos",
     "path":"folders/objetos/invocacaos.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_batata",
+    "path":"objects/obj_batata/obj_batata.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
