@@ -1,0 +1,6 @@
+
+
+alterando_imagem()
+movimentacao()
+
+
