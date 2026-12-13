@@ -1,7 +1,7 @@
 {
   "$GMFont":"",
   "%Name":"fn_pixalate",
-  "AntiAlias":0,
+  "AntiAlias":1,
   "applyKerning":0,
   "ascender":21,
   "ascenderOffset":0,

@@ -47,8 +47,8 @@
   ],
   "name":"rm_menu",
   "parent":{
-    "name":"Akiwara",
-    "path":"Akiwara.yyp",
+    "name":"Rooms",
+    "path":"folders/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

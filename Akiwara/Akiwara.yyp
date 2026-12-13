@@ -11,7 +11,9 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"fontes","folderPath":"folders/fontes.yy","name":"fontes","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"scripts","folderPath":"folders/scripts.yy","name":"scripts","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"objetos","folderPath":"folders/objetos.yy","name":"objetos","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"sons","folderPath":"folders/sons.yy","name":"sons","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"sprites","folderPath":"folders/sprites.yy","name":"sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"background","folderPath":"folders/sprites/background.yy","name":"background","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -35,11 +37,14 @@
   "resources":[
     {"id":{"name":"fn_pixalate","path":"fonts/fn_pixalate/fn_pixalate.yy",},},
     {"id":{"name":"fn_titulo","path":"fonts/fn_titulo/fn_titulo.yy",},},
+    {"id":{"name":"Obj_botao_escolha","path":"objects/Obj_botao_escolha/Obj_botao_escolha.yy",},},
     {"id":{"name":"obj_botao_menu","path":"objects/obj_botao_menu/obj_botao_menu.yy",},},
+    {"id":{"name":"obj_genio","path":"objects/obj_genio/obj_genio.yy",},},
     {"id":{"name":"obj_sub_titulo","path":"objects/obj_sub_titulo/obj_sub_titulo.yy",},},
     {"id":{"name":"obj_teste","path":"objects/obj_teste/obj_teste.yy",},},
     {"id":{"name":"rm_genio","path":"rooms/rm_genio/rm_genio.yy",},},
     {"id":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
+    {"id":{"name":"globais","path":"scripts/globais/globais.yy",},},
     {"id":{"name":"scr_squiggle","path":"scripts/scr_squiggle/scr_squiggle.yy",},},
     {"id":{"name":"shd_squiggle","path":"shaders/shd_squiggle/shd_squiggle.yy",},},
     {"id":{"name":"beep","path":"sounds/beep/beep.yy",},},
@@ -65,8 +70,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
     {"roomId":{"name":"rm_genio","path":"rooms/rm_genio/rm_genio.yy",},},
+    {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

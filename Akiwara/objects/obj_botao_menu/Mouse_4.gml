@@ -1,2 +1,1 @@
-room_goto(rm_genio)
-
+room_goto(destino)
