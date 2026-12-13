@@ -3,8 +3,10 @@ imagem_tamanho_maximo = 1
 tamanho = 0
 val = 0
 freq = 1
-numero = 50
-
+numero_minimo = 0
+numero_maximo = 100
+acertou = false
+numero_atual = (numero_maximo + numero_minimo) /2
 
 movimentacao = function()
 {
@@ -27,4 +29,8 @@ mensagem_jogador = function()
 }
 
 
+adivinhando_numero = function()
+{
+	numero_atual = clamp(numero_atual, numero_minimo, numero_maximo)
+}
 

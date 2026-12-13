@@ -4,8 +4,14 @@ texto_dialogo = function()
 	{
 		global.dialogo_genio = "Pois eu vou adivinhar seu número"
 	}
-	else if global.avancar >=2
+	else if global.avancar >=2 
 	{
-		instance_destroy()
+		visible = 0
 	}
+	
+	if global.finalizado
+	{
+		visible = 1
+	}
+	
 }

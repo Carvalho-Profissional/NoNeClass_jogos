@@ -3,6 +3,7 @@ escala_texto = 1
 texto_max = 1
 imagem_tamanho_maximo = 1
 tamanho_extendido = 0
+finalizado = false
 
 alterando_imagem = function()
 {
@@ -56,6 +57,11 @@ texto_dialogo = function()
 		visible = 1
 	}
 	else
+	{
+		visible = 0
+	}
+
+	if global.finalizado
 	{
 		visible = 0
 	}
