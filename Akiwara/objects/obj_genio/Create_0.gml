@@ -6,7 +6,7 @@ freq = 1
 numero_minimo = 0
 numero_maximo = 100
 acertou = false
-numero_atual = (numero_maximo + numero_minimo) /2
+numero_atual = round((numero_maximo + numero_minimo) /2)
 
 movimentacao = function()
 {
@@ -29,8 +29,5 @@ mensagem_jogador = function()
 }
 
 
-adivinhando_numero = function()
-{
-	numero_atual = clamp(numero_atual, numero_minimo, numero_maximo)
-}
+
 

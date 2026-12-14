@@ -4,7 +4,7 @@ show_debug_message("numero_atual: " + string(numero_atual))
 
 movimentacao()
 
-adivinhando_numero()
+numero_atual = clamp(numero_atual, numero_minimo, numero_maximo)
 
 if global.avancar >= 2 && !acertou
 {

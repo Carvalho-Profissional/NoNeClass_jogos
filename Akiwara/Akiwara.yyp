@@ -71,8 +71,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rm_genio","path":"rooms/rm_genio/rm_genio.yy",},},
     {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
+    {"roomId":{"name":"rm_genio","path":"rooms/rm_genio/rm_genio.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
