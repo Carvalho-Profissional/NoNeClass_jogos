@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"players",
-    "path":"folders/sprites/players.yy",
+    "name":"players_separados",
+    "path":"folders/sprites/players/players_separados.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
@@ -59,7 +59,7 @@
     },
     "name":"boto",
     "playback":1,
-    "playbackSpeed":30.0,
+    "playbackSpeed":0.0,
     "playbackSpeedType":0,
     "resourceType":"GMSequence",
     "resourceVersion":"2.0",
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":28,
+  "width":18,
 }

@@ -20,6 +20,7 @@
     {"$GMFolder":"","%Name":"placas","folderPath":"folders/sprites/placas.yy","name":"placas","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"plataformas","folderPath":"folders/sprites/plataformas.yy","name":"plataformas","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"players","folderPath":"folders/sprites/players.yy","name":"players","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"players_separados","folderPath":"folders/sprites/players/players_separados.yy","name":"players_separados","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[
@@ -72,6 +73,7 @@
   },
   "name":"Capivara_Jumper",
   "resources":[
+    {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"id":{"name":"rm_loja","path":"rooms/rm_loja/rm_loja.yy",},},
     {"id":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
@@ -108,6 +110,7 @@
     {"id":{"name":"plat_movel","path":"sprites/plat_movel/plat_movel.yy",},},
     {"id":{"name":"plat_queda","path":"sprites/plat_queda/plat_queda.yy",},},
     {"id":{"name":"plat_vert","path":"sprites/plat_vert/plat_vert.yy",},},
+    {"id":{"name":"spr_players","path":"sprites/spr_players/spr_players.yy",},},
     {"id":{"name":"taman","path":"sprites/taman/taman.yy",},},
     {"id":{"name":"vfx_boto","path":"sprites/vfx_boto/vfx_boto.yy",},},
     {"id":{"name":"vfx_capi","path":"sprites/vfx_capi/vfx_capi.yy",},},
@@ -116,8 +119,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
     {"roomId":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
+    {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
     {"roomId":{"name":"rm_loja","path":"rooms/rm_loja/rm_loja.yy",},},
     {"roomId":{"name":"rm_roupas","path":"rooms/rm_roupas/rm_roupas.yy",},},
     {"roomId":{"name":"rm_pontuacao","path":"rooms/rm_pontuacao/rm_pontuacao.yy",},},
