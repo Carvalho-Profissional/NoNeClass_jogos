@@ -1,0 +1,1 @@
+escala_max_imagem = 1.3

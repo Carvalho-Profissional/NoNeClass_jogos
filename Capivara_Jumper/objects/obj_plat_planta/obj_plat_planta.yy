@@ -1,18 +1,18 @@
 {
   "$GMObject":"",
-  "%Name":"obj_player",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "%Name":"obj_plat_planta",
+  "eventList":[],
   "managed":true,
-  "name":"obj_player",
+  "name":"obj_plat_planta",
   "overriddenProperties":[],
   "parent":{
-    "name":"objetos",
-    "path":"folders/objetos.yy",
+    "name":"plataformas",
+    "path":"folders/objetos/plataformas.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_plat_tora",
+    "path":"objects/obj_plat_tora/obj_plat_tora.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"capi",
-    "path":"sprites/capi/capi.yy",
+    "name":"plat_queda",
+    "path":"sprites/plat_queda/plat_queda.yy",
   },
   "spriteMaskId":null,
   "visible":true,

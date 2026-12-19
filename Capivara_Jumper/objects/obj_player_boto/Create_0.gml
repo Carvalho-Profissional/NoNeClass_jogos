@@ -1,0 +1,63 @@
+velh = 0
+velh_max = 2
+velv =0
+velv_max = -8
+grav = 0.3
+direita = 0
+esquerda = 0
+estado = 0
+camera_y = y
+camera_y_invocador = camera_get_view_y(view_camera[0]) - 380
+time = 60
+
+
+movimentacao = function()
+{
+	
+	direita = keyboard_check(ord("D")) || keyboard_check(vk_right)
+	esquerda = keyboard_check(ord("A")) || keyboard_check(vk_left)
+	
+	if direita || esquerda
+	{
+		velh = (direita - esquerda) * velh_max
+	}
+	else
+	{
+		velh = 0
+	}
+	x+=velh
+}
+
+quicando = function()
+{
+	if velv > 0
+	{	
+		if place_meeting(x,y+1, obj_plat_tora)
+		{
+			velv = velv_max
+			instance_create_layer(x,y,"instances", peido)
+		}
+	}
+	if velv <= 7
+	{
+		velv+= grav 
+	}
+	
+	y+=velv
+}
+
+
+camera =function()
+{
+	if (camera_y > y) camera_y = y
+	
+	camera_set_view_pos(view_camera[0],0, camera_y-140)
+	
+	if (y > camera_get_view_y(view_camera[0]) + 380)
+	{
+		game_restart()
+	}
+}
+
+
+
