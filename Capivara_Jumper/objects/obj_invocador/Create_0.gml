@@ -1,11 +1,3 @@
-var chance = random(100)
-
-if chance>50
-{
-	instance_create_layer(x,y-20 , layer, obj_acai10)
-}
-
-
 invocando_plats = function()
 {
 	var cam_height = camera_get_view_height(view_camera[0])

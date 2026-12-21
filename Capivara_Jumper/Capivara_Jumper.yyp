@@ -98,6 +98,7 @@
     {"id":{"name":"obj_plat_tora_vert","path":"objects/obj_plat_tora_vert/obj_plat_tora_vert.yy",},},
     {"id":{"name":"obj_plat_tora","path":"objects/obj_plat_tora/obj_plat_tora.yy",},},
     {"id":{"name":"obj_plat_tucanos","path":"objects/obj_plat_tucanos/obj_plat_tucanos.yy",},},
+    {"id":{"name":"obj_player_base","path":"objects/obj_player_base/obj_player_base.yy",},},
     {"id":{"name":"obj_player_boto","path":"objects/obj_player_boto/obj_player_boto.yy",},},
     {"id":{"name":"obj_player_capi","path":"objects/obj_player_capi/obj_player_capi.yy",},},
     {"id":{"name":"obj_player_taman","path":"objects/obj_player_taman/obj_player_taman.yy",},},

@@ -1,7 +1,7 @@
 velh = 0
 velh_max = 2
 velv =0
-velv_max = -8
+velv_max = -9
 grav = 0.3
 direita = 0
 esquerda = 0
@@ -13,7 +13,6 @@ time = 60
 
 movimentacao = function()
 {
-	
 	direita = keyboard_check(ord("D")) || keyboard_check(vk_right)
 	esquerda = keyboard_check(ord("A")) || keyboard_check(vk_left)
 	
@@ -25,6 +24,16 @@ movimentacao = function()
 	{
 		velh = 0
 	}
+	/*
+	if keyboard_check(ord("W"))
+	{
+		y-=3
+	}
+	if keyboard_check(ord("S"))
+	{
+		y+=3
+	}
+	*/
 	x+=velh
 }
 
@@ -32,12 +41,13 @@ quicando = function()
 {
 	if velv > 0
 	{	
-		if place_meeting(x,y+1, obj_plat_tora)
+		if place_meeting(x ,y+1, obj_plat_tora)
 		{
 			velv = velv_max
-			instance_create_layer(x,y,"instances", peido)
+			instance_create_layer(x- sprite_width/2,y-15,"instances", peido)
 		}
 	}
+	
 	if velv <= 7
 	{
 		velv+= grav 

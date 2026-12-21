@@ -1,3 +1,5 @@
-global.player_y = 0
+global.player_velv = 0
+
+global.pisando_folha = false
 
 

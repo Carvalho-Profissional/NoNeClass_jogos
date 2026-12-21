@@ -1,11 +1,7 @@
 {
   "$GMObject":"",
   "%Name":"obj_player_boto",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"obj_plat_tora","path":"objects/obj_plat_tora/obj_plat_tora.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "eventList":[],
   "managed":true,
   "name":"obj_player_boto",
   "overriddenProperties":[],
@@ -13,7 +9,10 @@
     "name":"player",
     "path":"folders/objetos/player.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_player_base",
+    "path":"objects/obj_player_base/obj_player_base.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
