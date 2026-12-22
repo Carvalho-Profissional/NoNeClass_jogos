@@ -32,6 +32,7 @@
   "physicsStartAwake":true,
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"sala","filters":[],"listItems":[],"multiselect":false,"name":"sala","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"rm_pontuacao","path":"rooms/rm_pontuacao/rm_pontuacao.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"rm_pontuacao","varType":5,},
+    {"$GMObjectProperty":"v2","%Name":"spr_index","filters":[],"listItems":[],"multiselect":false,"name":"spr_index","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"placa_record","path":"sprites/placa_record/placa_record.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"placa_record","varType":5,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

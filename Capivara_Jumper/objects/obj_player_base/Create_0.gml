@@ -44,6 +44,7 @@ quicando = function()
 		if place_meeting(x ,y+1, obj_plat_tora)
 		{
 			velv = velv_max
+			audio_play_sound(jump,0,0)
 			instance_create_layer(x- sprite_width/2,y-15,"instances", peido)
 		}
 	}

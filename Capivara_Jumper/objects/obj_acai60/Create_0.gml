@@ -1,1 +1,4 @@
-image_index=2
+// Inherit the parent event
+event_inherited();
+
+image_index = 2

@@ -6,12 +6,17 @@
   ],
   "managed":true,
   "name":"obj_acai30",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_acai10","path":"objects/obj_acai10/obj_acai10.yy",},"propertyId":{"name":"pontos","path":"objects/obj_acai10/obj_acai10.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"30",},
+  ],
   "parent":{
     "name":"acai",
     "path":"folders/objetos/acai.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_acai10",
+    "path":"objects/obj_acai10/obj_acai10.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

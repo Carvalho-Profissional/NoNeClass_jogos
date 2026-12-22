@@ -9,6 +9,14 @@ if chance>50
 {
 	instance_create_layer(x,y-20 , layer, obj_acai10)
 }
+if chance> 75
+{
+	instance_create_layer(x,y-20 , layer, obj_acai30)
+}
+if chance > 90
+{
+	instance_create_layer(x,y-20 , layer, obj_acai60)
+}
 
 
 invocando_plats = function()
@@ -20,7 +28,7 @@ invocando_plats = function()
 	if camera_get_view_y(view_camera[0]) + cam_height + marg < y
 	{
 		var  obj = choose(obj_plat_terra, obj_plat_planta, obj_plat_tora, obj_plat_tucanos)
-		var _x = choose(32, 64, 96, 128)
+		var _x = random_range(32, 128)
 		
 		instance_create_layer(_x, ystart - cam_height - marg, layer, obj)
 		instance_destroy()
