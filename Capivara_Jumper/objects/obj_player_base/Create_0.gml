@@ -9,6 +9,7 @@ estado = 0
 camera_y = y
 camera_y_invocador = camera_get_view_y(view_camera[0]) - 380
 time = 60
+ponts_acai = 0
 
 
 movimentacao = function()
@@ -44,6 +45,7 @@ quicando = function()
 		if place_meeting(x ,y+1, obj_plat_tora)
 		{
 			velv = velv_max
+			//global.pont_altura += round-(velv_max)
 			audio_play_sound(jump,0,0)
 			instance_create_layer(x- sprite_width/2,y-15,"instances", peido)
 		}
@@ -60,7 +62,7 @@ quicando = function()
 
 camera =function()
 {
-	if (camera_y > y) camera_y = y
+	if (camera_y > y) camera_y = y 
 	
 	camera_set_view_pos(view_camera[0],0, camera_y-140)
 	
@@ -68,6 +70,23 @@ camera =function()
 	{
 		game_restart()
 	}
+	
+	var pontos_y = round(y/10)
+	if pontos_y < 0
+	{
+		pontos_y = -pontos_y
+	}
+	
+	if global.pont_altura < pontos_y
+	{
+		global.pont_altura = pontos_y
+	}
+	
+	if global.pont_altura > global.pont_altura_max
+	{
+		global.pont_altura_max = global.pont_altura
+	}
+	
 }
 
 

@@ -13,7 +13,7 @@ if !instance_exists(obj_plat_planta)
 	show_debug_message("plat_destruida")
 }
 
-global.player_velv = velv
+global.pont_acai = ponts_acai
 quicando()
 
 movimentacao()

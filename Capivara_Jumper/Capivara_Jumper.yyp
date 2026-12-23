@@ -82,6 +82,7 @@
   "name":"Capivara_Jumper",
   "resources":[
     {"id":{"name":"fn_placas","path":"fonts/fn_placas/fn_placas.yy",},},
+    {"id":{"name":"fn_pontuacao","path":"fonts/fn_pontuacao/fn_pontuacao.yy",},},
     {"id":{"name":"obj_acai10","path":"objects/obj_acai10/obj_acai10.yy",},},
     {"id":{"name":"obj_acai30","path":"objects/obj_acai30/obj_acai30.yy",},},
     {"id":{"name":"obj_acai60","path":"objects/obj_acai60/obj_acai60.yy",},},
@@ -102,6 +103,7 @@
     {"id":{"name":"obj_player_boto","path":"objects/obj_player_boto/obj_player_boto.yy",},},
     {"id":{"name":"obj_player_capi","path":"objects/obj_player_capi/obj_player_capi.yy",},},
     {"id":{"name":"obj_player_taman","path":"objects/obj_player_taman/obj_player_taman.yy",},},
+    {"id":{"name":"obj_pontuacao","path":"objects/obj_pontuacao/obj_pontuacao.yy",},},
     {"id":{"name":"obj_texto_placa","path":"objects/obj_texto_placa/obj_texto_placa.yy",},},
     {"id":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"id":{"name":"rm_loja","path":"rooms/rm_loja/rm_loja.yy",},},
@@ -149,8 +151,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
+    {"roomId":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"roomId":{"name":"rm_loja","path":"rooms/rm_loja/rm_loja.yy",},},
     {"roomId":{"name":"rm_roupas","path":"rooms/rm_roupas/rm_roupas.yy",},},
     {"roomId":{"name":"rm_pontuacao","path":"rooms/rm_pontuacao/rm_pontuacao.yy",},},
