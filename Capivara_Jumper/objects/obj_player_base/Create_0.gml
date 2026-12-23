@@ -76,7 +76,7 @@ camera =function()
 	{
 		pontos_y = -pontos_y
 	}
-	
+	//Altura
 	if global.pont_altura < pontos_y
 	{
 		global.pont_altura = pontos_y
@@ -86,6 +86,18 @@ camera =function()
 	{
 		global.pont_altura_max = global.pont_altura
 	}
+	
+	//Açais
+	if ponts_acai > global.pont_acai
+	{
+		global.pont_acai = ponts_acai
+	}
+
+	if global.pont_acai > global.pont_acai_max
+	{
+		global.pont_acai_max = global.pont_acai
+	}
+	
 	
 }
 
