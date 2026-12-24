@@ -4,17 +4,12 @@
   "eventList":[],
   "managed":true,
   "name":"obj_player_capi",
-  "overriddenProperties":[
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_player_boto","path":"objects/obj_player_boto/obj_player_boto.yy",},"propertyId":{"name":"peido","path":"objects/obj_player_boto/obj_player_boto.yy",},"resource":{"name":"obj_peido_capi","path":"objects/obj_peido_capi/obj_peido_capi.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"obj_peido_capi",},
-  ],
+  "overriddenProperties":[],
   "parent":{
     "name":"player",
     "path":"folders/objetos/player.yy",
   },
-  "parentObjectId":{
-    "name":"obj_player_boto",
-    "path":"objects/obj_player_boto/obj_player_boto.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

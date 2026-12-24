@@ -1,3 +1,6 @@
+	global.pont_altura = 0
+	global.pont_acai = 0
+sprite_index = global.sprite_player 
 velh = 0
 velh_max = 2
 velv =0
@@ -47,7 +50,7 @@ quicando = function()
 			velv = velv_max
 			//global.pont_altura += round-(velv_max)
 			audio_play_sound(jump,0,0)
-			instance_create_layer(x- sprite_width/2,y-15,"instances", peido)
+			instance_create_layer(x-sprite_width/2,y-15,"instances", global.peido)
 		}
 	}
 	
@@ -62,6 +65,7 @@ quicando = function()
 
 camera =function()
 {
+
 	if (camera_y > y) camera_y = y 
 	
 	camera_set_view_pos(view_camera[0],0, camera_y-140)
@@ -88,15 +92,7 @@ camera =function()
 	}
 	
 	//Açais
-	if ponts_acai > global.pont_acai
-	{
-		global.pont_acai = ponts_acai
-	}
-
-	if global.pont_acai > global.pont_acai_max
-	{
-		global.pont_acai_max = global.pont_acai
-	}
+	
 	
 	
 }

@@ -1,1 +1,0 @@
-ponts_acai+=other.pontos
