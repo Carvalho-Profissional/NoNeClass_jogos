@@ -11,8 +11,8 @@
   "name":"obj_produtos",
   "overriddenProperties":[],
   "parent":{
-    "name":"placas",
-    "path":"folders/objetos/placas.yy",
+    "name":"loja",
+    "path":"folders/objetos/loja.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -30,8 +30,7 @@
   "physicsStartAwake":true,
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"sprite_player","filters":[],"listItems":[],"multiselect":false,"name":"sprite_player","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"capi","path":"sprites/capi/capi.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"capi","varType":5,},
-    {"$GMObjectProperty":"v2","%Name":"preco","filters":[],"listItems":[],"multiselect":false,"name":"preco","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"250","varType":0,},
-    {"$GMObjectProperty":"v2","%Name":"peido","filters":[],"listItems":[],"multiselect":false,"name":"peido","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"obj_peido_capi","path":"objects/obj_peido_capi/obj_peido_capi.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"obj_peido_capi","varType":5,},
+    {"$GMObjectProperty":"v2","%Name":"preco","filters":[],"listItems":[],"multiselect":false,"name":"preco","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":0,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

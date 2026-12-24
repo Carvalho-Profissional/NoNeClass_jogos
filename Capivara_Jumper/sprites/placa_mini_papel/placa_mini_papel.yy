@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"placas",
-    "path":"folders/sprites/placas.yy",
+    "name":"placa_mini_papel",
+    "path":"folders/sprites/placas/placa_mini_papel.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

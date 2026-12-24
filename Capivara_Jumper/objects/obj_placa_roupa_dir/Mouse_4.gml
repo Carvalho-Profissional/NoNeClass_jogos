@@ -1,0 +1,5 @@
+if global.boto
+{
+	escolhendo()
+}
+

@@ -12,21 +12,21 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"d9aa11cc-88d2-402e-9e39-6e62cc695cd7","name":"d9aa11cc-88d2-402e-9e39-6e62cc695cd7","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1ad769b5-bb57-474b-949d-b87ee8b96506","name":"1ad769b5-bb57-474b-949d-b87ee8b96506","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":53,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"9c37c3a5-27a9-43a3-9dd2-647ff7dab15b","blendMode":0,"displayName":"default","isLocked":false,"name":"9c37c3a5-27a9-43a3-9dd2-647ff7dab15b","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"d3ad1484-15f0-4c8d-b788-6de413ee7d56","blendMode":0,"displayName":"default","isLocked":false,"name":"d3ad1484-15f0-4c8d-b788-6de413ee7d56","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"placa_mini_papel_dir",
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"placas",
-    "path":"folders/sprites/placas.yy",
+    "name":"placa_mini_papel",
+    "path":"folders/sprites/placas/placa_mini_papel.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d9aa11cc-88d2-402e-9e39-6e62cc695cd7","path":"sprites/placa_mini_papel_dir/placa_mini_papel_dir.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"98377095-a201-4afb-808e-b5355644973a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1ad769b5-bb57-474b-949d-b87ee8b96506","path":"sprites/placa_mini_papel_dir/placa_mini_papel_dir.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"9f8b29c9-837e-4218-8229-3ef577ae116f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

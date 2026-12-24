@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":7,
   "parent":{
-    "name":"placas",
-    "path":"folders/sprites/placas.yy",
+    "name":"placa_salas",
+    "path":"folders/sprites/placas/placa_salas.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

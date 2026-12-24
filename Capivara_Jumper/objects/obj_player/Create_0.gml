@@ -1,5 +1,5 @@
-	global.pont_altura = 0
-	global.pont_acai = 0
+global.pont_altura = 0
+global.pont_acai = 0
 sprite_index = global.sprite_player 
 velh = 0
 velh_max = 2
@@ -72,7 +72,7 @@ camera =function()
 	
 	if (y > camera_get_view_y(view_camera[0]) + 380)
 	{
-		game_restart()
+		room_goto(rm_menu)
 	}
 	
 	var pontos_y = round(y/10)
