@@ -11,6 +11,7 @@
     {"name":"inst_4EFCDFE2","path":"rooms/rm_loja/rm_loja.yy",},
     {"name":"inst_AB60C23","path":"rooms/rm_loja/rm_loja.yy",},
     {"name":"inst_114CE0","path":"rooms/rm_loja/rm_loja.yy",},
+    {"name":"inst_1990818A","path":"rooms/rm_loja/rm_loja.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -26,6 +27,7 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_produtos","path":"objects/obj_produtos/obj_produtos.yy",},"propertyId":{"name":"sprite_player","path":"objects/obj_produtos/obj_produtos.yy",},"resource":{"name":"boto","path":"sprites/boto/boto.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"boto",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_produtos","path":"objects/obj_produtos/obj_produtos.yy",},"propertyId":{"name":"preco","path":"objects/obj_produtos/obj_produtos.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"500",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6,"scaleY":1.4,"x":41.0,"y":181.0,},
+        {"$GMRInstance":"v4","%Name":"inst_1990818A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1990818A","objectId":{"name":"obj_placa_saida","path":"objects/obj_placa_saida/obj_placa_saida.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":36.0,"y":308.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"placas","assets":[],"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"placas","properties":[],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"base","animationFPS":0.0,"animationSpeedType":0,"colour":4294967295,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"base","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"base_2","path":"sprites/base_2/base_2.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},

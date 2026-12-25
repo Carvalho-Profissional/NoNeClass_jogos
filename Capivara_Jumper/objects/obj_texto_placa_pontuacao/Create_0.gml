@@ -11,11 +11,7 @@ calculando = function()
 	{
 		pontos_alt += round(global.pont_altura_max / game_get_speed(gamespeed_fps)*3)
 	}
-	
-	if pontos_acai < global.pont_acai_max
-	{
-		pontos_acai += round(global.pont_acai_max / game_get_speed(gamespeed_fps)*3)
-	}
+	if (pontos_alt > global.pont_altura_max) pontos_alt = global.pont_altura_max 
 }
 
 escrevendo = function()
@@ -25,11 +21,7 @@ escrevendo = function()
 		draw_set_valign(1)
 		
 			draw_set_colour(c_black)
-				draw_text_transformed(round(x+pos_x/2), round(y+pos_y/3+30), $"Altura: {pontos_alt}", escala_texto, escala_texto, 0)
-			draw_set_colour(-1)
-			
-			draw_set_colour(c_black)
-				draw_text_transformed(round(x+pos_x/2), round(y+pos_y/3-25), $"Açais: {pontos_acai}", escala_texto, escala_texto, 0)
+				draw_text_transformed(round(x+pos_x/2), round(y+pos_y/3+15), $"ALTURA\nRECORD: {pontos_alt}", escala_texto, escala_texto, 0)
 			draw_set_colour(-1)
 			
 		draw_set_halign(-1)

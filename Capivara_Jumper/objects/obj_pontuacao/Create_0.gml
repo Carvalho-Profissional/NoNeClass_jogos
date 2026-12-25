@@ -9,6 +9,8 @@ calc_pontos = function()
 	{
 		pont_altura_gui+= round(global.pont_altura / game_get_speed(gamespeed_fps))
 	}
+	if (pont_altura_gui > global.pont_altura) pont_altura_gui = global.pont_altura
+	
 	if pont_acai_gui <= global.pont_acai
 	{
 		pont_acai_gui = global.pont_acai

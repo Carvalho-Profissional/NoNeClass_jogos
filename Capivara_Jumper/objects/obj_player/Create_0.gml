@@ -75,25 +75,20 @@ camera =function()
 		room_goto(rm_menu)
 	}
 	
-	var pontos_y = round(y/10)
+	var pontos_y = -round(y/10)
+	show_debug_message($"pontos_y : {pontos_y}")
 	if pontos_y < 0
 	{
-		pontos_y = -pontos_y
+		pontos_y *= -1
 	}
+
 	//Altura
 	if global.pont_altura < pontos_y
 	{
 		global.pont_altura = pontos_y
 	}
-	
-	if global.pont_altura > global.pont_altura_max
-	{
-		global.pont_altura_max = global.pont_altura
-	}
-	
-	//Açais
-	
-	
+	if (global.pont_altura > global.pont_altura_max) global.pont_altura_max = global.pont_altura
+
 	
 }
 
