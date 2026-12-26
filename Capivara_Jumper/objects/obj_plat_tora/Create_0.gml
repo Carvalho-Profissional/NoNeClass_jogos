@@ -30,18 +30,5 @@ invocando_plats = function()
 		
 		instance_create_layer(_x, ystart - cam_height - marg, layer, obj)
 		instance_destroy()
-		/*
-		if time <= 0
-		{
-			pode_invocar = true
-			if pode_invocar
-			{
-				instance_create_layer(_x, ystart - cam_height - marg, layer, obj)
-				pode_invocar = false
-			}
-			
-			instance_destroy()
-		}
-		*/
 	}
 }

@@ -159,6 +159,8 @@
     {"id":{"name":"plat_queda","path":"sprites/plat_queda/plat_queda.yy",},},
     {"id":{"name":"plat_vert","path":"sprites/plat_vert/plat_vert.yy",},},
     {"id":{"name":"spr_players","path":"sprites/spr_players/spr_players.yy",},},
+    {"id":{"name":"Spr_titulo1","path":"sprites/Spr_titulo1/Spr_titulo1.yy",},},
+    {"id":{"name":"Spr_titulo2","path":"sprites/Spr_titulo2/Spr_titulo2.yy",},},
     {"id":{"name":"taman_oculto","path":"sprites/taman_oculto/taman_oculto.yy",},},
     {"id":{"name":"taman","path":"sprites/taman/taman.yy",},},
     {"id":{"name":"vfx_boto","path":"sprites/vfx_boto/vfx_boto.yy",},},
